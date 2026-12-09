@@ -3,30 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fbf8f1">
-  <meta name="description" content="See what’s left across your AI subscriptions. Limits brings quotas, reset times, and usage history to your Android phone.">
-  <meta property="og:title" content="Limits for Android · Know what’s left">
-  <meta property="og:description" content="AI quotas, reset times, and usage history. All in view on Android.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Limits keeps AI subscription quotas, usage trends, and reset times in view on Android.">
+  <meta property="og:title" content="Limits for Android">
+  <meta property="og:description" content="AI quotas, usage trends, and reset times. In view on Android.">
   <meta property="og:type" content="website">
-  <title>Limits for Android · Know what’s left</title>
+  <title>Limits · AI usage at a glance on Android</title>
   <link rel="icon" type="image/svg+xml" href="assets/limits-mark.svg">
-  <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="./" aria-label="Limits home">
-        <img src="assets/limits-mark.svg" width="32" height="32" alt="">
-        <span>limits</span>
-      </a>
+      <a class="brand" href="./" aria-label="Limits home"><img src="assets/limits-mark.svg" width="32" height="32" alt=""><span>limits</span></a>
       <nav aria-label="Main navigation">
-        <a class="desktop-nav" href="#features">Features</a>
-        <a class="desktop-nav" href="#widgets">Widgets</a>
-        <a href="privacy/">Privacy</a>
+        <a href="#features">features</a>
+        <a href="#widgets">widgets</a>
+        <a href="#privacy">privacy</a>
       </nav>
-      <a class="button button-small button-outline" href="#get">Get the app</a>
+      <a class="button button-small button-ink" href="#download">download</a>
     </div>
   </header>
 
@@ -34,34 +31,31 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="android-icon" aria-hidden="true"></span> Built for Android</p>
-          <h1 id="hero-title">Know what’s left.<br><em>Keep building.</em></h1>
-          <p class="intro">See your AI quotas, usage history, and reset times in one place. Put the limits you check most right on your home screen.</p>
+          <p class="eyebrow"><svg class="icon android" aria-hidden="true"><use href="assets/icons.svg#android"/></svg> for android</p>
+          <h1 id="hero-title">know what’s left.<br><span>keep building.</span></h1>
+          <p class="intro">One view for your AI quotas, usage history, and reset times. Keep the limits you care about on your Android home screen.</p>
           <div class="actions">
-            <a class="button button-primary" href="#get">Get Limits for Android</a>
-            <a class="text-link" href="#features">Explore features</a>
+            <a class="button button-ink" href="https://github.com/itskavin/ai-limits-website/releases/download/v1.4.3/limits-1.4.3.apk"><svg class="icon android" aria-hidden="true"><use href="assets/icons.svg#android"/></svg> Download for Android</a>
+            <a class="text-link" href="#features">See how it works</a>
           </div>
         </div>
 
-        <figure class="hero-visual" aria-labelledby="preview-caption">
+        <figure class="hero-visual">
           <div class="phone-stage" aria-hidden="true">
-            <div class="stage-orbit"></div>
             <div class="phone phone-widgets">
               <div class="phone-screen wallpaper">
-                <div class="phone-status"><span>9:41</span><span class="status-icons">▰ ▴ ▰</span></div>
+                <div class="phone-status"><span>9:41</span><span>◢ ▰</span></div>
                 <div class="camera"></div>
                 <div class="home-date">Wed, Dec 9</div>
                 <div class="home-clock">9:41</div>
                 <div class="home-widget">
-                  <div class="widget-title"><img src="assets/limits-mark.svg" alt="" width="15" height="15"> Limits</div>
+                  <div class="widget-title"><img src="assets/limits-mark.svg" alt="" width="16" height="16"> Limits</div>
                   <div class="gauge-pair">
-                    <div><div class="gauge" style="--portion: 72%; --gauge-color: #d99a73"><b>72%</b></div><small>5-hour</small></div>
-                    <div><div class="gauge" style="--portion: 48%; --gauge-color: #a7b494"><b>48%</b></div><small>Weekly</small></div>
+                    <div><div class="gauge" style="--portion: 72%; --gauge-color: #edab88"><b>72%</b></div><small>5-hour</small></div>
+                    <div><div class="gauge" style="--portion: 48%; --gauge-color: #b9cfa8"><b>48%</b></div><small>Weekly</small></div>
                   </div>
                 </div>
-                <div class="home-widget home-widget-mini">
-                  <span>Next reset</span><strong>1h 24m</strong><small>Codex · 5-hour</small>
-                </div>
+                <div class="home-widget home-widget-mini"><span>Next reset</span><strong>1h 24m</strong><small>Codex · 5-hour</small></div>
                 <div class="home-dock"><i></i><i></i><i></i><i></i></div>
                 <div class="gesture"></div>
               </div>
@@ -69,28 +63,28 @@
 
             <div class="phone phone-dashboard">
               <div class="phone-screen app-screen">
-                <div class="phone-status"><span>9:41</span><span class="status-icons">▰ ▴ ▰</span></div>
+                <div class="phone-status"><span>9:41</span><span>◢ ▰</span></div>
                 <div class="camera"></div>
                 <div class="app-body">
                   <div class="app-heading"><span>Limits</span><span class="app-add">+</span></div>
                   <div class="app-kicker">2 subscriptions <span>Updated just now</span></div>
                   <div class="app-card">
-                    <div class="account-title"><span class="account-icon codex-icon">⌘</span><div><b>Codex</b><small>Personal · Plus</small></div></div>
+                    <div class="account-title"><span class="account-icon codex-icon"><img src="assets/providers/codex.svg" alt=""></span><div><b>Codex</b><small>Personal · Plus</small></div></div>
                     <div class="app-meter">
                       <div><span>5-hour</span><b>72%</b></div>
-                      <div class="meter-track"><i style="--fill: 72%; --meter-color: #799274"></i></div>
+                      <div class="meter-track"><i style="--fill: 72%; --meter-color: #72946c"></i></div>
                       <small>Resets in 1h 24m</small>
                     </div>
                     <div class="app-meter">
                       <div><span>Weekly</span><b>48%</b></div>
-                      <div class="meter-track"><i style="--fill: 48%; --meter-color: #c57e52"></i></div>
+                      <div class="meter-track"><i style="--fill: 48%; --meter-color: #be8056"></i></div>
                     </div>
                   </div>
                   <div class="app-card">
-                    <div class="account-title"><span class="account-icon claude-icon">✳</span><div><b>Claude Code</b><small>Work · Max</small></div></div>
+                    <div class="account-title"><span class="account-icon claude-icon"><img src="assets/providers/claude.svg" alt=""></span><div><b>Claude Code</b><small>Work · Max</small></div></div>
                     <div class="app-meter">
                       <div><span>5-hour</span><b>86%</b></div>
-                      <div class="meter-track"><i style="--fill: 86%; --meter-color: #799274"></i></div>
+                      <div class="meter-track"><i style="--fill: 86%; --meter-color: #72946c"></i></div>
                     </div>
                   </div>
                 </div>
@@ -99,106 +93,173 @@
               </div>
             </div>
           </div>
-          <figcaption id="preview-caption">Illustrated previews with sample data</figcaption>
+          <figcaption>Android previews with sample data</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="connections" aria-labelledby="connections-title">
+    <section class="provider-strip" aria-labelledby="providers-title">
       <div class="shell">
-        <h2 id="connections-title">Connect through the services you already use</h2>
-        <ul>
-          <li><span class="service-icon service-cpa" aria-hidden="true">▥</span> Oh My CPA</li>
-          <li><span class="service-icon service-router" aria-hidden="true">⇄</span> OpenRouter</li>
-          <li><span class="service-icon service-go" aria-hidden="true">■</span> OpenCode Go</li>
-          <li><span class="service-icon service-feed" aria-hidden="true">≋</span> HTTPS feeds</li>
+        <h2 id="providers-title">Track the tools you already use</h2>
+        <ul class="brands">
+          <li><img src="assets/providers/codex.svg" width="21" height="21" alt="">Codex</li>
+          <li><img src="assets/providers/claude.svg" width="21" height="21" alt="">Claude Code</li>
+          <li><img src="assets/providers/cursor.svg" width="21" height="21" alt="">Cursor</li>
+          <li><img src="assets/providers/openrouter.svg" width="21" height="21" alt="">OpenRouter</li>
+          <li><img src="assets/providers/opencode.svg" width="21" height="21" alt="">OpenCode Go</li>
         </ul>
+        <a class="text-link" href="support/#connections">See connection options</a>
       </div>
     </section>
 
-    <section id="features" class="shell feature-section" aria-labelledby="features-title">
-      <div class="feature-copy">
-        <p class="eyebrow">Limits &amp; insights</p>
-        <h2 id="features-title">See the next reset.<br><em>And the bigger picture.</em></h2>
-        <p>Check the remaining allowance and reset time for each subscription window. Open Insights to see requests, tokens, and usage trends from a connected Oh My CPA server.</p>
-        <ul class="check-list">
-          <li>Track multiple subscriptions in one view</li>
-          <li>Review usage history by account</li>
-          <li>Set low-quota and refill alerts</li>
-        </ul>
+    <section class="section shell split" id="features" aria-labelledby="reset-title">
+      <div class="section-copy">
+        <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg> reset watch</p>
+        <h2 id="reset-title">your next reset.<br><span>always in sight.</span></h2>
+        <p>Start a reset watch from any limit with a reported reset time. Follow the countdown in a notification and get a refill alert after a fresh usage check confirms your allowance is back.</p>
       </div>
-      <figure class="insight-visual">
-        <div class="insight-card" aria-hidden="true">
-          <div class="insight-top"><div><span>Insights</span><strong>Requests</strong></div><span class="range">7 days</span></div>
-          <div class="chart" style="--grid-color: #e9dfd3">
-            <div class="chart-column"><i style="--bar: 34%"></i><span>Thu</span></div>
-            <div class="chart-column"><i style="--bar: 50%"></i><span>Fri</span></div>
-            <div class="chart-column"><i style="--bar: 30%"></i><span>Sat</span></div>
-            <div class="chart-column"><i style="--bar: 43%"></i><span>Sun</span></div>
-            <div class="chart-column"><i style="--bar: 79%"></i><span>Mon</span></div>
-            <div class="chart-column"><i style="--bar: 64%"></i><span>Tue</span></div>
-            <div class="chart-column"><i style="--bar: 91%"></i><span>Wed</span></div>
+      <figure class="lock-preview" aria-label="Example Android lock screen with a Codex reset watch showing one hour and 24 minutes remaining">
+        <div class="lock-display" aria-hidden="true">
+          <div class="lock-date">Wed, Dec 9</div>
+          <div class="lock-time">9:41</div>
+          <div class="notification">
+            <img src="assets/limits-mark.svg" width="34" height="34" alt="">
+            <div><small>Limits · Reset watch</small><strong>Codex · 5-hour reset</strong></div>
+            <b>1h 24m</b>
           </div>
-          <div class="insight-footer"><span>Requests this week</span><b>1,264</b></div>
         </div>
-        <figcaption>Illustrated Insights preview with sample requests over seven days</figcaption>
       </figure>
     </section>
 
-    <section id="widgets" class="widgets-section" aria-labelledby="widgets-title">
+    <section class="section widgets-section" id="widgets" aria-labelledby="widgets-title">
       <div class="shell">
-        <p class="eyebrow">Widgets &amp; live updates</p>
-        <h2 id="widgets-title">Glance and get back to it.</h2>
-        <p class="section-intro">Put your most-used limits on your Android home screen. Choose the accounts, sizes, and layouts that work for you.</p>
-        <div class="widget-grid">
-          <article class="feature-tile tile-gauges">
-            <div class="tile-copy"><h3>Your limits, in view</h3><p>Pick bars or rings and show used or remaining quota across one or several accounts.</p></div>
-            <div class="tile-display tile-display-gauges" aria-hidden="true">
-              <div class="widget-title"><img src="assets/limits-mark.svg" width="18" height="18" alt=""> Limits</div>
+        <div class="section-copy centered">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#grid"/></svg> android widgets</p>
+          <h2 id="widgets-title">a quick glance is enough.</h2>
+          <p>Pin your most-used quotas to the home screen and choose the accounts, sizes, and layouts that suit you.</p>
+        </div>
+        <div class="widget-mosaic">
+          <article class="widget-tile widget-large">
+            <div>
+              <h3>your limits, on the home screen</h3>
+              <p>Pick rings or bars. Show what’s left across several accounts or give a single quota its own widget.</p>
+            </div>
+            <div class="widget-example" aria-hidden="true">
+              <div class="widget-title"><img src="assets/limits-mark.svg" width="21" height="21" alt=""> Limits</div>
               <div class="gauge-pair">
-                <div><div class="gauge" style="--portion: 72%; --gauge-color: #d99a73"><b>72%</b></div><small>5-hour</small></div>
-                <div><div class="gauge" style="--portion: 48%; --gauge-color: #a7b494"><b>48%</b></div><small>Weekly</small></div>
+                <div><div class="gauge" style="--portion: 72%; --gauge-color: #edab88"><b>72%</b></div><small>Codex · 5-hour</small></div>
+                <div><div class="gauge" style="--portion: 48%; --gauge-color: #b9cfa8"><b>48%</b></div><small>Codex · Weekly</small></div>
               </div>
             </div>
           </article>
-          <article class="feature-tile tile-reset">
-            <div class="tile-copy"><h3>A countdown for your next reset</h3><p>Start a reset watch to keep the reported reset time in an ongoing notification.</p></div>
-            <div class="tile-display tile-display-reset" aria-hidden="true">
-              <img src="assets/limits-mark.svg" width="35" height="35" alt="">
-              <div><b>Codex · 5-hour reset</b><small>Reset watch</small></div>
-              <strong>1h 24m</strong>
-            </div>
+          <article class="widget-tile">
+            <svg class="icon feature-icon" aria-hidden="true"><use href="assets/icons.svg#lock"/></svg>
+            <h3>before you unlock</h3>
+            <p>See the quota you choose on compatible Android lock screens. You control whether usage is visible there.</p>
+          </article>
+          <article class="widget-tile">
+            <svg class="icon feature-icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+            <h3>one swipe away</h3>
+            <p>Add the Limits tile to Android Quick Settings for a quick look at your highest active usage.</p>
           </article>
         </div>
-        <p class="note">Lock-screen widgets and promoted Live Updates depend on your device and Android version.</p>
+        <p class="section-note">Lock-screen widgets and promoted Live Updates depend on your device and Android version.</p>
       </div>
     </section>
 
-    <section class="shell privacy-band" aria-labelledby="privacy-title">
-      <div>
-        <p class="eyebrow">Privacy</p>
-        <h2 id="privacy-title">Your accounts stay yours.</h2>
-        <p>Limits has no separate sign-up. It stores connection credentials on your device using encryption and refreshes usage directly from the services you connect.</p>
+    <section class="section surface-section" id="alerts" aria-labelledby="alerts-title">
+      <div class="shell split">
+        <figure class="settings-preview" aria-label="Illustration of Limits notification settings for low quota, exhausted quota, predicted exhaustion, and confirmed refills">
+          <div class="settings-card" aria-hidden="true">
+            <div class="preview-header"><img src="assets/limits-mark.svg" width="36" height="36" alt=""><div><small>Settings</small><strong>Notifications</strong></div></div>
+            <div class="setting"><div><b>Low quota</b><small>Alert at 20% left</small></div><i class="switch switch-on"></i></div>
+            <div class="setting"><div><b>Quota exhausted</b><small>Alert at 0% left</small></div><i class="switch"></i></div>
+            <div class="setting"><div><b>Predicted exhaustion</b></div><i class="switch"></i></div>
+            <div class="setting"><div><b>Quota refilled</b><small>After a fresh check</small></div><i class="switch switch-on"></i></div>
+          </div>
+        </figure>
+        <div class="section-copy">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bell"/></svg> quota alerts</p>
+          <h2 id="alerts-title">know when you’re<br><span>running low.</span></h2>
+          <p>Choose when Limits should notify you. Set a low-quota threshold, get an alert when a quota is exhausted, or hear when a new check confirms a refill.</p>
+          <ul class="tag-list" aria-label="Alert controls"><li>Predicted exhaustion</li><li>Confirmed refills</li><li>Per-account muting</li></ul>
+        </div>
       </div>
-      <a class="button button-outline" href="privacy/">Read the privacy policy</a>
     </section>
 
-    <section id="get" class="get-section" aria-labelledby="get-title">
-      <div class="shell get-panel">
-        <img src="assets/limits-mark.svg" width="61" height="61" alt="">
-        <h2 id="get-title">Get Limits for Android.</h2>
-        <p>Requires Android 8.0 or later. Try the demo in Settings to explore Limits without connecting an account.</p>
-        <a class="button button-primary" href="https://github.com/itskavin/ai-limits-website/releases/download/v1.4.3/limits-1.4.3.apk">Download APK</a>
-        <p class="availability">Version 1.4.3 · 14.2 MB · <a href="https://github.com/itskavin/ai-limits-website/releases/tag/v1.4.3">Release notes and checksum</a></p>
+    <section class="section shell split" id="insights" aria-labelledby="insights-title">
+      <div class="section-copy">
+        <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chart"/></svg> usage insights</p>
+        <h2 id="insights-title">see your usage<br><span>over time.</span></h2>
+        <p>Connect an Oh My CPA server to chart requests, tokens, and usage trends. Open a subscription to look back at recent quota readings.</p>
+        <a class="text-link" href="support/#oh-my-cpa">Set up Oh My CPA</a>
+      </div>
+      <figure class="insights-preview" aria-label="Sample Insights chart with seven days of requests, totaling 1,264">
+        <div class="insight-card" aria-hidden="true">
+          <div class="insight-top"><div><small>Insights</small><strong>Requests</strong></div><span>7 days</span></div>
+          <div class="chart">
+            <div><i style="--bar: 34%"></i><span>Thu</span></div>
+            <div><i style="--bar: 50%"></i><span>Fri</span></div>
+            <div><i style="--bar: 30%"></i><span>Sat</span></div>
+            <div><i style="--bar: 43%"></i><span>Sun</span></div>
+            <div><i style="--bar: 79%"></i><span>Mon</span></div>
+            <div><i style="--bar: 64%"></i><span>Tue</span></div>
+            <div><i style="--bar: 91%"></i><span>Wed</span></div>
+          </div>
+          <div class="insight-total"><span>Sample requests</span><b>1,264</b></div>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section surface-section" aria-labelledby="faq-title">
+      <div class="shell faq-grid">
+        <div class="section-copy">
+          <h2 id="faq-title">getting started.</h2>
+          <p>Explore the dashboard and widgets with demo data or connect a service you already use.</p>
+          <a class="text-link" href="support/">Visit support</a>
+        </div>
+        <div class="faq">
+          <details><summary>Can I try Limits without connecting anything?</summary><p>Yes. Go to <strong>Settings → Accounts and data → Demo data</strong>. The demo adds sample subscriptions so you can explore the dashboard and widgets.</p></details>
+          <details><summary>Which subscriptions can Limits track?</summary><p>Use Oh My CPA or a private HTTPS feed to bring in supported subscription readings. Limits also has direct API-key options for OpenRouter, OpenCode Go, Ollama Cloud, and DeepSeek.</p></details>
+          <details><summary>When does usage refresh?</summary><p>Limits can refresh in the background when Android allows it. Reset countdowns use the last reported reset time. A refill alert waits for updated usage to confirm the reset.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="privacy" aria-labelledby="privacy-title">
+      <div class="section-copy centered">
+        <h2 id="privacy-title">your accounts stay yours.</h2>
+        <p>Limits works with the services and feeds you choose. You can use it without creating a Limits account.</p>
+      </div>
+      <div class="privacy-grid">
+        <article><svg class="icon feature-icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><h3>on your device</h3><p>The app stores the saved Oh My CPA snapshot locally and lets you choose what appears on widgets and notifications.</p></article>
+        <article><svg class="icon feature-icon" aria-hidden="true"><use href="assets/icons.svg#shield"/></svg><h3>encrypted credentials</h3><p>Android Keystore backs the encrypted storage for your connection credentials.</p></article>
+        <article><svg class="icon feature-icon" aria-hidden="true"><use href="assets/icons.svg#plug"/></svg><h3>the services you choose</h3><p>Refresh requests go to your connected provider, Oh My CPA server, or private usage feed.</p></article>
+      </div>
+      <div class="privacy-link"><a class="text-link" href="support/#connections">How connections work</a><a class="text-link" href="privacy/">Read the privacy policy</a></div>
+    </section>
+
+    <section class="shell download-section" id="download" aria-labelledby="download-title">
+      <div class="download-panel" id="get">
+        <img src="assets/limits-mark.svg" width="76" height="76" alt="">
+        <h2 id="download-title">your AI usage, always in view.</h2>
+        <p>Get Limits for Android 8.0 and later. Start with demo data or bring your own connections.</p>
+        <a class="button button-ink" href="https://github.com/itskavin/ai-limits-website/releases/download/v1.4.3/limits-1.4.3.apk"><svg class="icon android" aria-hidden="true"><use href="assets/icons.svg#android"/></svg> Download APK</a>
+        <p class="release-meta">Version 1.4.3 · 14.2 MB · <a href="https://github.com/itskavin/ai-limits-website/releases/tag/v1.4.3">Release notes and checksum</a></p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="shell footer-inner">
-      <a class="brand" href="./" aria-label="Limits home"><img src="assets/limits-mark.svg" width="28" height="28" alt=""><span>limits</span></a>
-      <span>© 2026 Limits for Android</span>
-      <nav aria-label="Footer navigation"><a href="privacy/">Privacy policy</a><a href="mailto:hello@thekavin.com">Contact</a></nav>
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="./" aria-label="Limits home"><img src="assets/limits-mark.svg" width="32" height="32" alt=""><span>limits</span></a>
+        <p>AI quota tracking for Android.</p>
+        <small>© 2026 Limits</small>
+      </div>
+      <nav class="footer-links" aria-label="Product"><b>Product</b><a href="#features">Features</a><a href="#widgets">Widgets</a><a href="#insights">Insights</a></nav>
+      <nav class="footer-links" aria-label="Connections"><b>Connections</b><a href="support/#oh-my-cpa">Oh My CPA</a><a href="support/#connections">API keys</a><a href="support/#feeds">HTTPS feeds</a></nav>
+      <nav class="footer-links" aria-label="Help"><b>Help</b><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="mailto:hello@thekavin.com">Contact</a></nav>
     </div>
   </footer>
 </body>
